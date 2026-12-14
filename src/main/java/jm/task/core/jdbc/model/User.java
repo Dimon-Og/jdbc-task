@@ -59,4 +59,9 @@ public class User {
     public void setAge(Byte age) {
         this.age = age;
     }
+
+    @Override
+    public String toString() {
+        return "id = %d, name = %s, lastName = %s, age = %d".formatted(getId(), getName(), getLastName(), getAge());
+    }
 }
